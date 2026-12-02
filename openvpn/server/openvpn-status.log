@@ -1,9 +1,11 @@
 TITLE,OpenVPN 2.7.0 x86_64-pc-linux-gnu [SSL (OpenSSL)] [LZO] [LZ4] [EPOLL] [PKCS11] [MH/PKTINFO] [AEAD] [DCO]
-TIME,2026-12-01 08:06:07,1796130367
+TIME,2026-12-01 21:15:07,1796177707
 HEADER,CLIENT_LIST,Common Name,Real Address,Virtual Address,Virtual IPv6 Address,Bytes Received,Bytes Sent,Connected Since,Connected Since (time_t),Username,Client ID,Peer ID,Data Channel Cipher
-CLIENT_LIST,oracle-api-client,tcp4-server:170.9.224.83:37016,10.8.0.2,,8973,8864,2026-12-01 08:01:08,1796130068,UNDEF,1210,0,AES-256-GCM
+CLIENT_LIST,oracle-api-client,tcp4-server:170.9.224.83:37016,10.8.0.2,,700874,701751,2026-12-01 08:01:08,1796130068,UNDEF,1210,0,AES-256-GCM
+CLIENT_LIST,pentester,tcp4-server:35.33.200.139:19469,10.8.0.8,,24234,24271,2026-12-01 20:51:45,1796176305,UNDEF,1402,1,AES-256-GCM
 HEADER,ROUTING_TABLE,Virtual Address,Common Name,Real Address,Last Ref,Last Ref (time_t)
 ROUTING_TABLE,10.8.0.2,oracle-api-client,tcp4-server:170.9.224.83:37016,2026-12-01 08:01:08,1796130068
+ROUTING_TABLE,10.8.0.8,pentester,tcp4-server:35.33.200.139:19469,2026-12-01 20:51:46,1796176306
 GLOBAL_STATS,Max bcast/mcast queue length,0
 GLOBAL_STATS,dco_enabled,1
 END
