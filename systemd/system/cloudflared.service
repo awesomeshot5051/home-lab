@@ -1,12 +1,14 @@
 [Unit]
-Description=Cloudflare-DoH-Proxy
-After=network.target
+Description=Cloudflare Tunnel client
+After=network-online.target
+Wants=network-online.target
 
 [Service]
-User=cloudflared
-ExecStart=/usr/bin/cloudflared proxy-dns --address 127.0.0.1 --port 5053 --upstream https://1.1.1.1/dns-query --upstream https://1.0.0.1/dns-query
+TimeoutStartSec=15
+Type=notify
+ExecStart=/usr/bin/cloudflared --no-autoupdate tunnel run --token-file /etc/cloudflared/token
 Restart=on-failure
-RestartSec=5
+RestartSec=5s
 
 [Install]
 WantedBy=multi-user.target
