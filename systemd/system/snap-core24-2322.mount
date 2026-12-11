@@ -1,11 +1,11 @@
 [Unit]
-Description=Mount unit for core24, revision 2124
+Description=Mount unit for core24, revision 2322
 After=snapd.mounts-pre.target
 Before=snapd.mounts.target
 
 [Mount]
-What=/var/lib/snapd/snaps/core24_2124.snap
-Where=/snap/core24/2124
+What=/var/lib/snapd/snaps/core24_2322.snap
+Where=/snap/core24/2322
 Type=squashfs
 Options=nodev,ro,x-gdu.hide,x-gvfs-hide
 LazyUnmount=yes
