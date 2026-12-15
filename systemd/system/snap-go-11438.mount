@@ -1,11 +1,11 @@
 [Unit]
-Description=Mount unit for go, revision 11382
+Description=Mount unit for go, revision 11438
 After=snapd.mounts-pre.target
 Before=snapd.mounts.target
 
 [Mount]
-What=/var/lib/snapd/snaps/go_11382.snap
-Where=/snap/go/11382
+What=/var/lib/snapd/snaps/go_11438.snap
+Where=/snap/go/11438
 Type=squashfs
 Options=nodev,ro,x-gdu.hide,x-gvfs-hide
 LazyUnmount=yes
