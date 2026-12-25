@@ -1,0 +1,16 @@
+[Unit]
+Description=GitHub Issues Discord Threads Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=awesomeshot5051
+WorkingDirectory=/home/awesomeshot5051/release
+ExecStart=/bin/bash /home/awesomeshot5051/release/run.sh
+Restart=on-failure
+RestartSec=5
+Environment=NODE_ENV=production
+EnvironmentFile=/home/awesomeshot5051/release/.env
+[Install]
+WantedBy=multi-user.target
